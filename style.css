@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f8f7;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #168b83;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin: 5px;
+}
+
+main {
+    width: 80%;
+    margin: 25px auto;
+}
+
+.form-section, .stories-section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+h2 {
+    color: #168b83;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+button {
+    background-color: #168b83;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #106b65;
+}
+
+article {
+    background-color: #e6f5f2;
+    padding: 15px;
+    margin-top: 15px;
+    border-left: 5px solid #168b83;
+    border-radius: 5px;
+}
+
+article h3 {
+    color: #168b83;
+}
+
+footer {
+    background-color: #168b83;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
